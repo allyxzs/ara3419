@@ -1,0 +1,10 @@
+name: ara3419
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Peppers Care Coach — plans a gentle care routine for pepper plants: sessions, minutes per plant and review time (ARA 3419, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3419:
+    main: src/main.cr
